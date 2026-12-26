@@ -1,0 +1,18 @@
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+*.exe
+.qa/
+SaveVaultData/
+
+# Local libraries, synced copies and game saves
+/SaveVault/
+/backups/
+*.sqlite3
+*.sqlite3-*
+*.sl2
+*.sav
+*.bak
+.env
+.env.*
